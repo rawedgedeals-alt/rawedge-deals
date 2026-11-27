@@ -44,6 +44,15 @@ h1 em{font-style:normal;color:var(--green)}
 .cta{display:block;text-align:center;background:var(--green);color:#04120b;font-weight:1000;text-decoration:none;padding:14px;border-radius:12px;font-size:16px}
 .cta:hover{background:#4dffb8}
 .fine{font-size:12px;color:var(--muted);text-align:center}
+.bf{max-width:var(--max);margin:0 auto;padding:26px 16px 2px}
+.bf-title{font-size:clamp(32px,6vw,54px);line-height:1.02;letter-spacing:-.03em;margin:10px 0}
+.bf-title em{font-style:normal;color:var(--gold)}
+.bf .lede{color:var(--muted);max-width:680px;margin:0}
+.bf-grid{padding-left:0;padding-right:0;max-width:none}
+.bf-card p{flex:none}
+.bf-card .offer{flex:1;color:var(--text);font-size:15px}
+.bf-card .catch{font-size:13px}
+.bf-card .catch strong{color:var(--gold)}
 .section{max-width:var(--max);margin:0 auto;padding:28px 16px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
 .panel h2{margin-top:0;font-size:24px}
@@ -63,6 +72,42 @@ footer a{color:#b9f5dd}
     <div class="eyebrow">RawEdge · The links page</div>
     <h1>Pick a casino.<br><em>Get the signup bonus.</em></h1>
     <p>Every casino we're affiliated with, on one simple page. Click a name, land on the casino, and the current signup bonus is right there. No reviews, no rankings — those live on the main site, and they're never for sale.</p>
+  </section>
+  <section class="bf" id="black-friday" aria-label="Black Friday deals">
+    <div class="eyebrow">Limited time · Ends this week</div>
+    <h2 class="bf-title">BLACK <em>FRIDAY</em> DEALS</h2>
+    <p class="lede">Black Friday offers for the sweepstakes casinos we're affiliated with, as sent to us by PriorityPlay on Nov 20. The amounts and dates are theirs; the catches are printed by us, plain. Read the catch before you click — and check each casino's own page for the full terms.</p>
+    <div class="grid bf-grid">
+      <article class="card bf-card">
+        <div class="cat">Black Friday · Spins awarded Fri Nov 27</div>
+        <h2>Zula Casino</h2>
+        <p class="offer">Up to <strong>500 Free Spins</strong> through daily purchases, Nov 23–26: any purchase earns 10 spins that day, $30+ earns 20, $100+ earns 50 — with bonus spins for playing all four days. Every spin is awarded on Black Friday, Friday Nov 27.</p>
+        <p class="catch"><strong>The catch:</strong> you earn the spins by purchasing on the promo days (Nov 23–26), and they don't land in your account until Nov 27.</p>
+        <a class="cta" href="https://track.zulacasino.fun/click?o=3&a=102439&c=17" target="_blank" rel="sponsored noopener noreferrer">Claim the Black Friday deal →</a>
+      </article>
+      <article class="card bf-card">
+        <div class="cat">Black Friday · Ends Nov 27</div>
+        <h2>Sportzino</h2>
+        <p class="offer">New players: <strong>210,000 Gold Coins + 10 Free Sweeps Coins</strong> on registration and verification, plus up to <strong>50 Free Spins</strong> with your first purchase. Runs Nov 23–27.</p>
+        <p class="catch"><strong>The catch:</strong> the free coins require a completed registration and account verification — no verification, no coins. The extra spins require a first purchase.</p>
+        <a class="cta" href="https://track.sportzino.fun/click?o=2&a=102439&c=18" target="_blank" rel="sponsored noopener noreferrer">Claim the Black Friday deal →</a>
+      </article>
+      <article class="card bf-card">
+        <div class="cat">Black Friday · Ends Nov 30</div>
+        <h2>Yay Casino</h2>
+        <p class="offer">New players: <strong>777,000 Gold Coins + 777 Free Spins for $24.99</strong> on your first purchase. The spins play on Yay Diamond 10X. Runs through Nov 30.</p>
+        <p class="catch"><strong>The catch:</strong> it's a paid starter pack, not a freebie — $24.99 on a first purchase, new players only.</p>
+        <a class="cta" href="https://track.yaycasino.fun/click?o=5&a=102439&c=28" target="_blank" rel="sponsored noopener noreferrer">Claim the Black Friday deal →</a>
+      </article>
+      <article class="card bf-card">
+        <div class="cat">Black Friday · Ends Nov 30</div>
+        <h2>Fortune Wins</h2>
+        <p class="offer">New players: <strong>577,600 Gold Coins + 2,888 Fortune Coins for $8.88</strong> (regularly $28.88), on top of the regular sign-up bonuses — including 20 Free Spins. Runs through Nov 30.</p>
+        <p class="catch"><strong>The catch:</strong> another paid starter pack — $8.88 for the discounted bundle, new players only. Straight-up note: this button is a plain link to Fortune Wins' offer page, not an affiliate link — we earn nothing if you click it.</p>
+        <!-- TODO: swap in PriorityPlay promo tracking link from dashboard when owner provides it -->
+        <a class="cta" href="https://fortunewins.com/offers/black-friday/" target="_blank" rel="noopener noreferrer">See the offer at Fortune Wins →</a>
+      </article>
+    </div>
   </section>
   <div class="filters" role="group" aria-label="Filter casinos">
     <button class="active" data-filter="all">All casinos</button>
